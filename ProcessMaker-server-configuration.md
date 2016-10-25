@@ -1,6 +1,8 @@
 Here, we are going to view the specific configuration that apply to the use of ProcessMaker server along with GLPi and with the [ProcessMaker plugin](https://github.com/tomolimo/processmaker).
 
-###  Creation of specific skins: create two ProcessMaker skins, one called `glpi_classic` and one `glpi_neoclassic` based respectively on `classic` and `neoclassic`:
+###  Creation of specific skins
+
+Create two ProcessMaker skins, one called `glpi_classic` and one `glpi_neoclassic` based respectively on `classic` and `neoclassic`:
 
 ![New skin](images/2016-10-25 14_49_57-(new skin).png).
 
