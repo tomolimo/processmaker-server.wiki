@@ -15,7 +15,7 @@ You should get:
 Note: these new skins **MUST** not be selected in ProcessMaker web interface, they are required in order to be able to differentiate a URL call from GLPi web interface or from ProcessMaker web interface.
 
 
-### Creation of specific URL re-write rules:
+### Creation of specific URL re-write rules
 
 In order to prevent any CORS problems in Javascript scripts between GLPi pages and ProcessMaker pages, we need to define a common `document.domain` name. For this I provide the `web.config` file (for IIS) which is in the `workflow/public_html` web folder. This file includes three `outboundRules`, and one `preCondition`. The `preCondition` is used by the `outboundRules`.
 
