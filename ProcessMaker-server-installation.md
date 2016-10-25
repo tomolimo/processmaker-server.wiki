@@ -1,6 +1,6 @@
 Installation of ProcessMaker server is quite easy:
 
-Note: In this wiki you'll find help to install it on Windows and IIS, but it should be almost strait forward to install it on Linux (ProcessMaker wiki URL is http://wiki.processmaker.com/3.1/sys_administration#qt-3_1_sys_administration_tabs-ui-tabs2). At any time, you may refer to the official wiki, but do not install anything at this point.
+Note: In this wiki you'll find help to install it on Windows and IIS, but it should be almost strait forward to install it on Linux (ProcessMaker wiki URL is <http://wiki.processmaker.com/3.1/sys_administration#qt-3_1_sys_administration_tabs-ui-tabs2>). At any time, you may refer to the official wiki, but do not install anything at this point.
 
 As a global instruction list, you may follow these:
 
