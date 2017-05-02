@@ -1,3 +1,6 @@
+This page shows you main information about compatibility.
+You may also check official compatibility page [Installation Requirements and Software Requirements](http://wiki.processmaker.com/3.0/ProcessMaker_Installation_Requirements#Software_Requirements)
+
 ## PHP compatibility
 
 * ProcessMaker 3.0.1.8 does NOT support PHP 7.
@@ -13,5 +16,3 @@
 
 * Currently not tested with it, but I'll be happy to receive your own test results.
 
-## ProcessMaker System Configuration screen copy
-[[images/system information.png]]
