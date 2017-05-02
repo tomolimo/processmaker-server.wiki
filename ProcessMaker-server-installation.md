@@ -18,5 +18,3 @@ This section provides all information needed to install the ProcessMaker server 
 1. Configure [[Inbound rewrite rules]]
 1. Normally, at this step you should be able to start a web page on your web server, see [ProcessMaker Wiki Step 6 of manual installation](http://wiki.processmaker.com/3.0/Windows_Manual_Installation#Step_6:_Setting_up_ProcessMaker), and to configure your default workspace.
 
-
-After this default configuration, to continue with dedicated configuration see [[ProcessMaker server configuration]]
