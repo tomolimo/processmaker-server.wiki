@@ -12,7 +12,7 @@ You should get:
 
 [[images/2016-10-25 14_58_58-skin list.png]]
 
-Note: these new skins **MUST** not be selected in ProcessMaker web interface, they are required in order to be able to differentiate a URL call from GLPi web interface or from ProcessMaker web interface.
+Note: these new skins **MUST** not be selected in ProcessMaker web interface, they are required in order to be able to differentiate a URL call from GLPI web interface or from ProcessMaker web interface.
 
 ## Modification of Roles
 To be able to get all information of a process, you need to adjust roles:
