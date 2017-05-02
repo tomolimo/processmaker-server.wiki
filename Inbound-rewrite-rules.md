@@ -14,18 +14,8 @@ Into
     RewriteRule ^(.*)$ /glpi/app.php [QSA,L]
 
 ### For IIS
-The following lines of the web.config file must be modified:
+The correct setting is already included into the web.config file delivered by the 3.0.1.8-RE-1.2 release
 
-    <rule name="ProcessMaker Rule" stopProcessing="true">  
-      <match url="^.*/(.*)$" ignoreCase="true" />  
-      <action type="Rewrite" url="app.php" />  
-      </rule>
-Into
-
-    <rule name="ProcessMaker Rule" stopProcessing="true">  
-      <match url="^.*/(.*)$" ignoreCase="true" />  
-      <action type="Rewrite" url="glpi/app.php" />  
-      </rule>
-
-
+### For Nginx
+See the [[Nginx]] setting page, as it is already included
 
