@@ -17,7 +17,7 @@ Note: these new skins **MUST** not be selected in ProcessMaker web interface, th
 ## Modification of Roles
 To be able to get all information of a process, you need to adjust roles:
 [[images/role list.png]]
-To edit role permissions: select it in role list, and click Edit: you should see the permission list, click on 'Edit Permissions'.
+To edit role permissions: select it in role list, and click 'Permissions' [[images/role list permissions button.png]]: you should see the permission list, click on 'Edit Permissions'.
 
 
 ### PROCESSMAKER_ADMIN
