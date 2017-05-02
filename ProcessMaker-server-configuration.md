@@ -6,7 +6,7 @@ Create two ProcessMaker skins, one called `glpi_classic` and one `glpi_neoclassi
 
 [[images/2016-10-25 14_49_57-new skin.png]]
 
-Please respect the new skin names, as they are used for URL re-write.
+Please respect the new skin names, as they are used for Javascript compatibility between GLPI forms and Processmaker forms.
 
 You should get:
 
