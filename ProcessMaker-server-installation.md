@@ -18,7 +18,10 @@ Notes:
 1. Open the downloaded archive, and extract it onto the desired folder
 1. Configure your web server to point to the `/workflow/public_html` folder
 1. PHP should already be installed and configured for your web server, I will not detail this point as so many tutorials already exist for that. Pay attention to the version that must be used for ProcessMaker (check the ProcessMaker official wiki).
-1. MySQL (or MariaDB) must be used for the DB server for ProcessMaker server. ATTENTION to the `mysql strict mode` that must be de-activated for ProcessMaker (check the ProcessMaker official wiki).
+1. Configure virtual host:
+   1. Configure virtual host for[Apache 2.2](http://wiki.processmaker.com/3.0/ProcessMaker_CentOS_RHEL_Installation#VirtualHost_in_Apache_2.2)
+   1. Configure virtual host for[Apache 2.4](http://wiki.processmaker.com/3.0/ProcessMaker_CentOS_RHEL_Installation#VirtualHost_in_Apache_2.4)
+   1. Configure virtual host for [[IIS]]
 1. Configure [[Inbound rewrite rules]]
 1. Normally, at this step you should be able to start a web page on your web server, see [ProcessMaker Wiki Step 6 of manual installation](http://wiki.processmaker.com/3.1/Windows_Manual_Installation#Step_6:_Setting_up_ProcessMaker), and to configure your default workspace.
 
