@@ -17,7 +17,9 @@ Note: these new skins **MUST** not be selected in ProcessMaker web interface, th
 ## Modification of Roles
 To be able to get all information of a process, you need to adjust roles:
 [[images/role list.png]]
-To edit role permissions: select it in role list, and click 'Permissions' [[images/role list permissions button.png]]: you should see the permission list, click on 'Edit Permissions'.
+To edit role permissions: select it in role list, and click 'Permissions' 
+[[images/role list permissions button.png]]
+You should see the permission list, then click on 'Edit Permissions'.
 
 
 ### PROCESSMAKER_ADMIN
@@ -31,6 +33,5 @@ We are not currently using this role.
 Be sure that following permissions are assigned to this operator role.
 [[images/permissions for operator role.png]]
 
-
-## Creation of default ProcessMaker admin user
-
+## Creation of default GLPI user group
+In order to ease assignment of tasks to any user in GLPI, create a default group that will receive (during user/group synchronization) any GLPI user. Name it, for example 'GLPI User' (any name will do).
