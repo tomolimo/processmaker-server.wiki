@@ -16,7 +16,7 @@ This section provides all information needed to install the ProcessMaker server 
    1. Configure virtual host for [Apache 2.4](http://wiki.processmaker.com/3.0/ProcessMaker_CentOS_RHEL_Installation#VirtualHost_in_Apache_2.4)
    1. Configure virtual host for [[IIS]]
 1. Configure [[Inbound rewrite rules]]
-1. Normally, at this step you should be able to start a web page on your web server, see [ProcessMaker Wiki Step 6 of manual installation](http://wiki.processmaker.com/3.1/Windows_Manual_Installation#Step_6:_Setting_up_ProcessMaker), and to configure your default workspace.
+1. Normally, at this step you should be able to start a web page on your web server, see [ProcessMaker Wiki Step 6 of manual installation](http://wiki.processmaker.com/3.0/Windows_Manual_Installation#Step_6:_Setting_up_ProcessMaker), and to configure your default workspace.
 
 
 After this default configuration, to continue with dedicated configuration see [[ProcessMaker server configuration]]
