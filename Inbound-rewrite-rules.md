@@ -14,7 +14,7 @@ Into
     RewriteRule ^(.*)$ /glpi/app.php [QSA,L]
 
 ### For IIS
-The correct setting is already included into the web.config file delivered by the 3.0.1.8-RE-1.2 release
+The correct setting is already included into the web.config file delivered by our own release
 
 ### For Nginx
 See the [[Nginx]] setting page, as it is already included
