@@ -1,4 +1,4 @@
-Welcome to the processmaker-server wiki!
+# Welcome to the processmaker-server wiki!
 
 This wiki is about to:
 
