@@ -3,4 +3,4 @@ Here, we are going to view the specific configuration that apply to the use of P
 1. [[Skins]]
 1. [[Roles]]
 1. [[Default Group]]
-1. [[Localization, internationalization, languages]]
+1. [[Languages]]
