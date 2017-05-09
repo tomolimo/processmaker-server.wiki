@@ -31,3 +31,5 @@ Notes:
 
 ### PHP Information
 This is the phpinfo() page.
+
+[[images/2017-05-09 13_23_29-(php information).png]]
