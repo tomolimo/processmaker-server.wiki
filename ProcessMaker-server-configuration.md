@@ -35,3 +35,43 @@ Be sure that following permissions are assigned to this operator role.
 
 ## Creation of default GLPI user group
 In order to ease assignment of tasks to any user in GLPI, create a default group that will receive (during user/group synchronization) all GLPI user. Name it, for example 'GLPI Users' (any name will do).
+
+## Localization, internationalization, languages
+PM server supports several languages (see: <https://sourceforge.net/projects/processmaker/files/Translations/> and this: <http://wiki.processmaker.com/3.0/Languages#Installing_Additional_Translations>.
+Prefer a more recent file for translation and also use only a primary language translation file (i.e.: use processmaker.fr.po and not processmaker.fr-FR.po).
+
+If primary language file doesn't exist, then just edit the po file with any text editor and empty the **X-Poedit-Country**.
+
+Before:
+
+    msgid ""
+    msgstr ""
+    "Project-Id-Version: ProcessMaker 3.0.1.8.patch1\n"
+    "POT-Creation-Date: \n"
+    "PO-Revision-Date: 2016-09-22 08:32:57\n"
+    "Last-Translator: \n"
+    "Language-Team: Colosa Developers Team <developers@colosa.com>\n"
+    "MIME-Version: 1.0\n"
+    "Content-Type: text/plain; charset=utf-8\n"
+    "Content-Transfer_Encoding: 8bit\n"
+    "X-Poedit-Language: French\n"
+    "X-Poedit-Country: France\n"
+    "X-Poedit-SourceCharset: utf-8\n"
+    "Content-Transfer-Encoding: 8bit\n"
+
+After:
+
+    msgid ""
+    msgstr ""
+    "Project-Id-Version: ProcessMaker 3.0.1.8.patch1\n"
+    "POT-Creation-Date: \n"
+    "PO-Revision-Date: 2016-09-22 08:32:57\n"
+    "Last-Translator: \n"
+    "Language-Team: Colosa Developers Team <developers@colosa.com>\n"
+    "MIME-Version: 1.0\n"
+    "Content-Type: text/plain; charset=utf-8\n"
+    "Content-Transfer_Encoding: 8bit\n"
+    "X-Poedit-Language: French\n"
+    "X-Poedit-Country: \n"
+    "X-Poedit-SourceCharset: utf-8\n"
+    "Content-Transfer-Encoding: 8bit\n"
