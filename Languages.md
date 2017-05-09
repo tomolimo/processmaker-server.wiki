@@ -1,3 +1,6 @@
+This section will give you the minimal information to run GLPI and PM server
+For complete references, you may read: <http://wiki.processmaker.com/3.0/Translating_ProcessMaker>
+
 ## Localization, internationalization, languages
 You must install in PM server the default GLPI language, otherwise languages will not match between GLPI and PM server.
 PM server supports several languages (see: <https://sourceforge.net/projects/processmaker/files/Translations/> and this: <http://wiki.processmaker.com/3.0/Languages#Installing_Additional_Translations>.
