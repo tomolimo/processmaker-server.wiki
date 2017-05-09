@@ -18,4 +18,5 @@ This section provides all information needed to install the ProcessMaker server 
    1. Configure virtual host for [[IIS]]
 1. Configure [[Inbound rewrite rules]]
 1. Normally, at this step you should be able to start a web page on your web server, see [ProcessMaker Wiki Step 6 of manual installation](http://wiki.processmaker.com/3.0/Windows_Manual_Installation#Step_6:_Setting_up_ProcessMaker), and to configure your default workspace. Don't forget to de-activate MySQL STRICT mode before doing the setup. You my re-enable it after.
+1. Install the languages you need. The languages must match the ones that are used in GLPI. A fallback into English is implemented, i.e.: if the language used in GLPI is not available in PM server, then English will be used in the embedded forms viewed in GLPI.
 
