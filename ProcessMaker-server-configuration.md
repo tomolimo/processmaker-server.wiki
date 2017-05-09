@@ -2,11 +2,7 @@ Here, we are going to view the specific configuration that apply to the use of P
 
 1. [[Skins]]
 1. [[Roles]]
-
-
-
-## Creation of default GLPI user group
-In order to ease assignment of tasks to any user in GLPI, create a default group that will receive (during user/group synchronization) all GLPI user. Name it, for example 'GLPI Users' (any name will do).
+1. [[Default Group]]
 
 ## Localization, internationalization, languages
 You must install in PM server the default GLPI language, otherwise languages will not match between GLPI and PM server.
