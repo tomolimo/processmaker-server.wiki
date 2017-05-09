@@ -1,4 +1,3 @@
-
 ## Localization, internationalization, languages
 You must install in PM server the default GLPI language, otherwise languages will not match between GLPI and PM server.
 PM server supports several languages (see: <https://sourceforge.net/projects/processmaker/files/Translations/> and this: <http://wiki.processmaker.com/3.0/Languages#Installing_Additional_Translations>.
@@ -39,3 +38,5 @@ After:
     "X-Poedit-Country: \n"
     "X-Poedit-SourceCharset: utf-8\n"
     "Content-Transfer-Encoding: 8bit\n"
+
+
