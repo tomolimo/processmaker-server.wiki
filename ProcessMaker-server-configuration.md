@@ -3,6 +3,7 @@ Here, we are going to view the specific configuration that apply to the use of P
 1. [[Skins]]
 1. [[Roles]]
 1. [[Default Group]]
+1. [[Languages]]
 
 ## Localization, internationalization, languages
 You must install in PM server the default GLPI language, otherwise languages will not match between GLPI and PM server.
