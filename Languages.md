@@ -44,3 +44,18 @@ After:
 You should get a language list that'll look more or less to the one below:
 
 [[images/2017-05-09 11_12_07-(Languages).png]]
+
+
+## What if my GLPI language is not available in PM languages?
+Very easy, just use the processmaker.en.po language. Export it from PM server:
+
+[[images/2017-05-09 12_55_07-(export language).png]]
+
+Then rename the file to (let's say processmaker.de.po for German language), then edit the file with a text editor and change the two lines `"X-Poedit-Language: Lang\n" "X-Poedit-Country: Country\n"` into `"X-Poedit-Language: German\n" "X-Poedit-Country: \n"`
+Save it and import it in PM server. Of course you'll get English instead of German, but it's better than noting :smiley: 
+
+Note: you may use an old translation file: one that was for a previous version of PM server. For German language, I'm using one from release 2.5.1:
+
+[[images/2017-05-09 13_03_31-(language list with de).png]]
+
+
