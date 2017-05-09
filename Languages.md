@@ -40,3 +40,7 @@ After:
     "Content-Transfer-Encoding: 8bit\n"
 
 
+## Language list
+You should get a language list that'll look more or less to the one below:
+
+[[images/2017-05-09 11_12_07-(Languages).png]]
