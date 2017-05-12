@@ -4,7 +4,7 @@ For complete references, you may read: <http://wiki.processmaker.com/3.0/Transla
 ## Localization, internationalization, languages
 You must install in PM server the default GLPI language, otherwise languages will not match between GLPI and PM server.
 PM server supports several languages (see: <https://sourceforge.net/projects/processmaker/files/Translations/> and this: <http://wiki.processmaker.com/3.0/Languages#Installing_Additional_Translations>.
-Prefer a more recent file for translation and also use only a **primary language translation file** (i.e.: use processmaker.fr.po and not processmaker.fr-FR.po). Event if you download a file that seems to be a primary language file, please check this mandatory setting directly in the po file itself using any text editor.
+Prefer a more recent file for translation and also use only a **primary language translation file** (i.e.: use processmaker.fr.po and not processmaker.fr-FR.po). Event if you downloaded a file that seems to be a primary language file, please check this mandatory setting directly in the po file itself using any text editor.
 
 If primary language file doesn't exist, then just edit the po file with any text editor and empty the **X-Poedit-Country**.
 
