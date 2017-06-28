@@ -3,9 +3,9 @@ This section is under construction
 # Install and configuration
 ### ProcessMaker
 
-Copy content of zipped file processmaker_debug_triggers.zip into processmaker installation folder
+Copy content of zipped file [processmaker_debug_triggers.zip](zip/processmaker_debug_triggers.zip) into processmaker installation folder.  
 You should get a new folder in workflow/public_html/ named triggers
-[processmaker_debug_triggers.zip](zip/processmaker_debug_triggers.zip)
+
 
 ### XDebug
 1. Install on the PM server the xDebug PHP extension from https://xdebug.org/docs/install (choose the method that fits your operating system)
@@ -57,19 +57,18 @@ Note: _ip_address_of_your_visual_studio_code_ is the IP address of your machine 
 }   
 ```
 
-Example of paths for me:
-_local_path_to_pm_folder_on_server_used_by_xdebug_: L:\\inetpub\\wwwroot\\pm
+Example of paths for me:  
+_local_path_to_pm_folder_on_server_used_by_xdebug_: L:\\inetpub\\wwwroot\\pm  
 _remote_path_to_pm_folder_on_server_used_by_vsc_: \\\\glpi.com\\l$\\inetpub\\wwwroot\\pm
 
 # Debug session
 
-1. In VSC Explorer, open file `_remote_path_to_pm_folder_on_server_used_by_vsc_/workflow/engine/classes/class.wsBase.php`
-1. Go To line 2323
-1. Toggle a breakpoint
+1. in PM server admin, set the Process debug setting to Yes for the process you want to debug.
+1. In VSC Explorer, open folder `_remote_path_to_pm_folder_on_server_used_by_vsc_/workflow/public_html/triggers`
+1. open the trigger file you want to debug
+1. Toggle a breakpoint where you need. Note: in the trigger you want to debug, you may add PHP lines like `xdebug_break();` (not mandatory)
 1. You may disable the 'Everything' breakpoint which is set by default, it's in the 'Debug' view and in the breakpoint list (bottom left).
-![image](https://user-images.githubusercontent.com/7569958/27330713-e35b4ed8-55ba-11e7-8c84-33118d0d15b6.png)
 
-1. Start GLPI in your browser
-1. go to 'Automatic Actions', open pmusers form.
-1. Click on 'Execute', and you should see your VSC with a breakpoint
+1. Start PM serveur admin (or GLPI if you want to debug a trigger used in GLPI) in your browser
+1. Execute task by task your process until you reach the breakpoint
 
