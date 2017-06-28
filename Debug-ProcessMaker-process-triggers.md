@@ -5,6 +5,7 @@ This section is under construction
 
 Copy content of zipped file processmaker_debug_triggers.zip into processmaker installation folder
 You should get a new folder in workflow/public_html/ named triggers
+[processmaker_debug_triggers.zip](zip/processmaker_debug_triggers.zip)
 
 ### XDebug
 1. Install on the PM server the xDebug PHP extension from https://xdebug.org/docs/install (choose the method that fits your operating system)
