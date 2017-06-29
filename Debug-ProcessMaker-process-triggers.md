@@ -65,8 +65,8 @@ _remote_path_to_pm_folder_on_server_used_by_vsc_: \\\\glpi.com\\l$\\inetpub\\www
 # Debug session
 
 1. in PM server admin, set the Process debug setting to Yes for the process you want to debug.
-1. In VSC Explorer, open folder `_remote_path_to_pm_folder_on_server_used_by_vsc_/workflow/public_html/triggers`
-1. open the trigger file you want to debug
+1. In VSC Explorer, open the folder defined above.
+1. open the trigger file you want to debug in (`_remote_path_to_pm_folder_on_server_used_by_vsc_/workflow/public_html/triggers`)
 1. Toggle a breakpoint where you need. Note: in the trigger you want to debug, you may add PHP lines like `xdebug_break();` (not mandatory)
 1. You may disable the 'Everything' breakpoint which is set by default, it's in the 'Debug' view and in the breakpoint list (bottom left).
 
