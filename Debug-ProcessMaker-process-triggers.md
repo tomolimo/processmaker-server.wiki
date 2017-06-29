@@ -59,7 +59,8 @@ Note: _ip_address_of_your_visual_studio_code_ is the IP address of your machine 
 
 Example of paths for me:  
 _local_path_to_pm_folder_on_server_used_by_xdebug_: L:\\inetpub\\wwwroot\\pm  
-_remote_path_to_pm_folder_on_server_used_by_vsc_: \\\\glpi.com\\l$\\inetpub\\wwwroot\\pm
+_remote_path_to_pm_folder_on_server_used_by_vsc_: \\\\glpi.com\\l$\\inetpub\\wwwroot\\pm  
+**Note**: instead of using a _remote_path_to_pm_folder_on_server_used_by_vsc_ you may use a local path as soon as the local path contains a copy of the remote path. There is an issue in VSC PHP debugger regarding the local path: you must respect capitalization of the local path, but not for the drive lettre that must be lowercase!
 
 # Debug session
 
