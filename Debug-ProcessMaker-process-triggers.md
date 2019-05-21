@@ -1,4 +1,4 @@
-This section will show you how to debug your PHP triggers line by line, like if you were in your IDE.
+This section will show you how to debug your PHP triggers line by line, like if you were in your prefered development environment.
 This method is very easy to config and use.
 
 # Install and configuration
