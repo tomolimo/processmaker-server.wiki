@@ -25,7 +25,7 @@ Note: _ip_address_of_your_visual_studio_code_ is the IP address of your machine 
 1. Install Visual Studio Code (=VSC) from https://code.visualstudio.com/ on the client machine
 1. Start VSC, and install "PHP Extension Pack" (author Felix Becker) from marketplace
 1. Switch to 'Debug' view
-1. Start a debug session (it will propose you to choose an environment, select PHP), verify that the 'launch.json' file is like following: 
+1. Start a debug session (it will propose you to choose an environment, select PHP), verify that the 'Listen for Xdebug' section is in the 'launch.json' file and is like following: 
 ```   
 {
    "version": "0.2.0",
@@ -36,14 +36,7 @@ Note: _ip_address_of_your_visual_studio_code_ is the IP address of your machine 
          "request": "launch",
          "port": 9000
       },
-      {
-         "name": "Launch currently open script",
-         "type": "php",
-         "request": "launch",
-         "program": "${file}",
-         "cwd": "${fileDirname}",
-         "port": 9000
-      }
+...
    ]
 }   
 ```
