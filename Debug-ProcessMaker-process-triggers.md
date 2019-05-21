@@ -49,5 +49,5 @@ Note: _ip_address_of_your_visual_studio_code_ is the IP address of your machine 
 1. Disable the breakpoint for 'Everything' which is set by default, it's in the 'Debug' view and in the breakpoint list (bottom left).
 1. In PM serveur admin (or GLPI if you want to debug a trigger used in GLPI) in your browser and start a case of the process you want to debug.
 1. Execute task by task your case until you reach the breakpoint.
-1. Don't forget to comment out the `xdebug_break()` function call when you are finished with your debug, otherwise yo may get PHP dumps.
+1. Don't forget to comment out the `xdebug_break();` function call when you are finished with your debug, otherwise you may get PHP dumps.
 
