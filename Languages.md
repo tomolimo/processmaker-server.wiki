@@ -55,7 +55,7 @@ Very easy, just use the processmaker.en.po language. Export it from PM server:
 [[images/2017-05-09 12_55_07-(export language).png]]
 
 Then rename the file to (let's say processmaker.de.po for German language), then edit the file with a text editor and change the two lines `"X-Poedit-Language: Lang\n" "X-Poedit-Country: Country\n"` into `"X-Poedit-Language: German\n" "X-Poedit-Country: \n"`
-Save it and import it in PM server. Of course you'll get English instead of German, but it's better than noting :smiley: 
+Save it and import it in PM server. Of course you'll get English instead of German, but it's better than nothing :smiley: 
 
 Note: you may use an old translation file: one that was for a previous version of PM server. For German language, I'm using one from release 2.5.1:
 
