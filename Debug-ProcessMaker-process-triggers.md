@@ -1,5 +1,5 @@
 This section will show you how to debug your PHP triggers line by line, like if you were in your preferred development environment.
-This method is very easy to config and use.
+This method is very easy to configure and use.
 
 # Install and configuration
 
