@@ -18,5 +18,5 @@ Be sure that all available permissions are assigned to this admin role.
 GLPI ProcessMaker Plugin is not currently using this role.
 
 ### PROCESSMAKER_OPERATOR
-Be sure that following permissions are assigned to this operator role.
+Be sure that, at least, following permissions are assigned to this operator role.
 [[images/permissions for operator role.png]]
