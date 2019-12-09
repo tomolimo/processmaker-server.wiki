@@ -1,7 +1,7 @@
 This section provides all information needed to install the ProcessMaker server the right way to be able to use it with the [GLPI Processmaker plugin](https://github.com/tomolimo/processmaker) and GLPI.
 
 ## Notes
-1. We are using a modified version of the [ProcessMaker Community Edition](http://www.processmaker.com/community-support) which you can download from our [repository](http://github.com/tomolimo/processmaker-server/releases/latest).
+1. We are using a modified version of the [ProcessMaker Community Edition](https://www.processmaker.com/resources/developer-corner/open-source/) which you can download from our [repository](http://github.com/tomolimo/processmaker-server/releases/latest).
 1. ProcessMaker server is not relocatable, i.e. it is not possible to install it in a sub-folder of a web server (for example: "http://my.server.com/processmaker/..."), it must be in a root folder by itself, like explained in the wiki (you may use a virtual host). 
 1. ProcessMaker server and GLPI server may share the same MySQL instance, but it's not mandatory.
 1. See also [[PHP and MySQL compatibility]] notes
