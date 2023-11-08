@@ -5,7 +5,7 @@ You may also check official compatibility page [Installation Requirements and So
 
 * ProcessMaker 3.0.1.8 does NOT support PHP 7.
 * ProcessMaker 3.0.1.8 is currently compatible with version 5.5.33+ or 5.6+.
-* ProcessMaker 3.3.0 does support PHP 5.6.x and PHP 7.1.x, but does NOT support PHP 7.2. We are currently using PHP 7.1.24
+* ProcessMaker 3.3.0 does support PHP 5.6.x and PHP 7.1.x, but does NOT support PHP 7.2. We are currently using PHP 7.1.33
 
 
 ## MySQL compatibility
