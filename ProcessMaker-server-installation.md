@@ -13,7 +13,7 @@ This section provides all information needed to install the ProcessMaker server 
 1. Configure your web server to point to the `/workflow/public_html` folder
 1. Configure virtual host:
    1. Configure virtual host for [Apache 2.2](http://wiki.processmaker.com/3.0/ProcessMaker_CentOS_RHEL_Installation#VirtualHost_in_Apache_2.2)
-   1. Configure virtual host for [Apache 2.4](http://wiki.processmaker.com/3.0/ProcessMaker_CentOS_RHEL_Installation#VirtualHost_in_Apache_2.4)
+   1. Configure virtual host for [Apache 2.4](http://wiki.processmaker.com/3.0/ProcessMaker_CentOS_RHEL_Installation#VirtualHost_in_Apache_2.4), and for PHP-FPM [Apache 2.4 and PHP-FPM](http://wiki.processmaker.com/Stack_275#Step_6:_Apache_Server_Configuration_to_Include_PHP-FPM)
    1. Configure virtual host for [[Nginx]]
    1. Configure virtual host for [[IIS]]
 1. Configure [[Inbound rewrite rules]]
